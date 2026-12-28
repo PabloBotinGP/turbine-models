@@ -1,0 +1,19 @@
+name: VestasV150_4.2MW_150 #N/A
+nickname: Vestas_V150-4.2 #N/A
+rated_power: 4200 #kW
+rated_wind_speed: #m/s
+cut_in_wind_speed: 3 #m/s
+cut_out_wind_speed: 22.5 #m/s
+rotor_diameter: 150 #m
+hub_height: 105 #m, most common in ERCOT
+drivetrain: #N/A
+control: #N/A
+iec_class: IIIB #N/A
+group: Onshore
+power_curve_file: Onshore/VestasV150_4.2MW_150.csv
+manufacturer: Vestas #N/A
+origin: 'commercially available' #options are 'commercially available', 'reference model', or 'legacy product'
+power_curve_type: 'theoretical' #options are 'experimental' or 'theoretical'
+rated_tsr: #tip-speed ratio
+notes: "Synthetic curve, not manufacturer data. Rescaled from the Vestas V100-1.8 curve in the SAM turbine library (BSD-3-Clause, Alliance for Energy Innovation): wind speed x 1.0122, power x 2.3333."
+reference_links: ['https://energy.usgs.gov/uswtdb/', 'https://www.vestas.com/en/energy-solutions/onshore-wind-turbines/4-mw-platform/V150-4-2-MW', 'https://github.com/NREL/SAM/blob/6784bdf1235354c1909e4ead8a5e5b9ad83728a9/deploy/libraries/Wind%20Turbines.csv'] #N/A

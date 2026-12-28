@@ -1,5 +1,8 @@
 # Release Notes
 
+## Unreleased
+* added 20 onshore turbine models common in ERCOT, with synthetic power curves rescaled from similar turbines in the SAM library (GE, Vestas, Nordex, and Siemens Gamesa)
+
 ## Version 0.2.2, April 3, 2026
 * Updated links for lab name change (renamed from NREL to NLR or NatLabRockies)
 
