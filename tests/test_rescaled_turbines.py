@@ -11,7 +11,6 @@ from turbine_models.turbine_spell_checker_tools import get_best_match_turbine_in
 TURBINES = {
     "GE_2.82-127": (2820, 127),
     "GE_2.5-127": (2520, 127),
-    "Nordex_AW125-3000": (3000, 125),
     "GE_1.85-87": (1850, 87),
     "Vestas_V120-2.2": (2200, 120),
     "GE_2.3-116": (2300, 116),

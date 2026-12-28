@@ -91,7 +91,6 @@ supported_turbines = {
     # Commercial models, synthetic curves rescaled from similar turbines (see notes in the specs)
     'GE_2.82-127': 'GE_2.82MW_127',
     'GE_2.5-127': 'GE_2.52MW_127',
-    'Nordex_AW125-3000': 'NordexAW125_3MW_125',
     'GE_1.85-87': 'GE_1.85MW_87',
     'Vestas_V120-2.2': 'VestasV120_2.2MW_120',
     'GE_2.3-116': 'GE_2.3MW_116',
