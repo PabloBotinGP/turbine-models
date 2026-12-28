@@ -15,5 +15,5 @@ manufacturer: Siemens Gamesa #N/A
 origin: 'commercially available' #options are 'commercially available', 'reference model', or 'legacy product'
 power_curve_type: 'theoretical' #options are 'experimental' or 'theoretical'
 rated_tsr: #tip-speed ratio
-notes: "Synthetic curve, not manufacturer data. Rescaled from the Siemens SWT-2.3MW-108m curve in the SAM turbine library (BSD-3-Clause, Alliance for Energy Innovation): wind speed x 1.0110, power x 1.5435. No public source was found for cut-in and cut-out, so the curve stops at the cut-out of the base curve."
-reference_links: ['https://energy.usgs.gov/uswtdb/', 'https://github.com/NREL/SAM/blob/6784bdf1235354c1909e4ead8a5e5b9ad83728a9/deploy/libraries/Wind%20Turbines.csv'] #N/A
+notes: "Synthetic curve, not manufacturer data. Rescaled from the Siemens SWT-2.3MW-108m curve in the SAM turbine library (BSD 3-Clause, copyright 2019 Alliance for Sustainable Energy, LLC): wind speed x 1.0110, power x 1.5435. No public source was found for cut-in and cut-out, so the curve stops at the cut-out of the base curve."
+reference_links: ['https://energy.usgs.gov/uswtdb/', 'https://github.com/NREL/SAM/blob/6784bdf1235354c1909e4ead8a5e5b9ad83728a9/deploy/libraries/Wind%20Turbines.csv', 'https://assets.siemens-energy.com/dam/468e4bf3-2c20-435d-a838-b36f00aa86c0/siemens-gamesa-on-aftermarket-product-catalogue-pdf_Original%20file.pdf'] #N/A

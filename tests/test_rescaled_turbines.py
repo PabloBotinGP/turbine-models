@@ -5,6 +5,7 @@ import pytest
 from turbine_models import Turbines
 from turbine_models.supported_turbines import supported_turbines
 from turbine_models.tools.interface_tools import get_pysam_turbine_specs
+from turbine_models.turbine_spell_checker_tools import get_best_match_turbine_in_library
 
 # nickname: (rated power [kW], rotor diameter [m]), from the US Wind Turbine Database
 TURBINES = {
@@ -28,6 +29,27 @@ TURBINES = {
     "GE_1.715-103": (1715, 103),
     "GE_2.0-116": (2000, 116),
     "GE_1.5-91": (1500, 91),
+    "Vestas_V126-3.45": (3450, 126),
+    "GE_2.72-116": (2720, 116),
+    "GE_1.6-97": (1600, 97),
+    "GE_1.62-87": (1620, 87),
+    "Nordex_N155-4.5": (4500, 155),
+    "Vestas_V117-3.3": (3300, 117),
+    "Nordex_AW140-3000": (3000, 140),
+    "Nordex_AW132-3465": (3465, 132),
+    "Vestas_V136-4.5": (4500, 136),
+    "Vestas_V162-5.6": (5600, 162),
+    "Nordex_N155-4.8": (4800, 155),
+    "SG_4.5-145": (4500, 145),
+    "Vestas_V150-4.5": (4500, 150),
+    "Mitsubishi_MWT102-2.4": (2400, 102),
+    "SG_2.625-120": (2625, 120),
+    "Vestas_V116-2.0": (2000, 116),
+    "Vestas_V162-6.0": (6000, 162),
+    "SG_2.625-126": (2625, 126),
+    "Nordex_AW132-3000": (3000, 132),
+    "SG_3.1-129": (3100, 129),
+    "GE_2.5-120": (2500, 120),
 }
 
 
@@ -72,3 +94,12 @@ def test_pysam_specs(turbine):
     pysam_specs = get_pysam_turbine_specs(nickname)
     assert pysam_specs["wind_turbine_rotor_diameter"] == specs["rotor_diameter"]
     assert max(pysam_specs["wind_turbine_powercurve_powerout"]) == specs["rated_power"]
+
+
+def test_name_matching(turbine):
+    _, specs = turbine
+    assert get_best_match_turbine_in_library(specs["name"], Turbines()) == specs["name"]
+
+
+def test_partial_names_of_other_turbines():
+    assert get_best_match_turbine_in_library("SWIFT", Turbines()) == "SWIFT_1kW_2.1"

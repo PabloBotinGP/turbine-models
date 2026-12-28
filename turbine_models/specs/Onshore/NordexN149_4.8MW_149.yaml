@@ -15,5 +15,5 @@ manufacturer: Nordex #N/A
 origin: 'commercially available' #options are 'commercially available', 'reference model', or 'legacy product'
 power_curve_type: 'theoretical' #options are 'experimental' or 'theoretical'
 rated_tsr: #tip-speed ratio
-notes: "Synthetic curve, not manufacturer data. Rescaled from the Nordex N100-2500 curve in the SAM turbine library (BSD-3-Clause, Alliance for Energy Innovation): wind speed x 0.9527, power x 1.9200."
+notes: "Synthetic curve, not manufacturer data. Rescaled from the Nordex N100-2500 curve in the SAM turbine library (BSD 3-Clause, copyright 2019 Alliance for Sustainable Energy, LLC): wind speed x 0.9527, power x 1.9200."
 reference_links: ['https://energy.usgs.gov/uswtdb/', 'https://www.nordex-online.com/en/product/n149-4-0-4-5/', 'https://github.com/NREL/SAM/blob/6784bdf1235354c1909e4ead8a5e5b9ad83728a9/deploy/libraries/Wind%20Turbines.csv'] #N/A
